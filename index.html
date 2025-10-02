@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>¡Sorpresa AR!</title>
+
+  <!-- model-viewer (ver en tu espacio) -->
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+
+  <!-- A-Frame + AR.js -->
+  <script src="https://aframe.io/releases/1.2.0/aframe.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/AR-js-org/AR.js@3.3.2/aframe/build/aframe-ar.js"></script>
+
+  <style>
+    body { margin:0; font-family: Inter, system-ui, Arial; background:#0b1220; color:#fff; display:flex; flex-direction:column; min-height:100vh;}
+    header { padding:14px; background: linear-gradient(90deg,#ff7aa2,#ffd18f); color:#111; text-align:center; }
+    main { padding:12px; flex:1; display:flex; gap:12px; flex-direction:column; align-items:center; }
+    .card { max-width:920px; width:100%; background:rgba(255,255,255,0.03); border-radius:12px; padding:12px; }
+    .actions { display:flex; gap:8px; margin-top:10px; flex-wrap:wrap; }
+    .btn { padding:10px 14px; border-radius:10px; border:0; cursor:pointer; background:#0ea5a8; color:white; font-weight:700; }
+    .small { font-size:0.9rem; color:#d1d5db; margin-top:8px; }
+    #ar-section { display:none; width:100%; max-width:720px; margin-top:12px; }
+    a-scene { width:100%; height:60vh; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>¡Abre la cámara y descubre la sorpresa!</h1>
+    <div style="font-size:0.95rem;">Abre este link en tu móvil, permite la cámara y sigue las instrucciones.</div>
+  </header>
+
+  <main>
+    <div class="card">
+      <strong>1) Vista AR nativa — \"Ver en tu espacio\"</strong>
+      <div class="small">Pulsa el botón para colocar el 3D en tu entorno (mejor en Android; iOS puede requerir `model.usdz`).</div>
+
+      <div style="margin-top:10px;">
+        <model-viewer id="modelViewer" src="happy.glb"
+                      ios-src="model.usdz"
+                      alt="Sorpresa 3D"
+                      ar
+                      ar-modes="webxr scene-viewer quick-look"
+                      camera-controls
+                      auto-rotate
+                      style="width:100%; height:320px; border-radius:8px; background:transparent;">
+        </model-viewer>
+      </div>
+
+      <div style="margin-top:14px;">
+        <strong>2) AR con marcador (respaldo)</strong>
+        <div class="small">Pulsa "Iniciar AR" y apunta al marker (la tarjeta / la imagen exportada desde tu SVG).</div>

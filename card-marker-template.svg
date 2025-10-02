@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs>
+<linearGradient id="g1" x1="0" x2="1">
+<stop offset="0" stop-color="#ffb3c6"/>
+<stop offset="1" stop-color="#ffd89b"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="675" rx="28" fill="#ffffff" />
+<rect x="18" y="18" width="1164" height="639" rx="20" fill="url(#g1)" />
+
+
+<!-- Area central del marker: usa alto contraste y formas distintivas -->
+<g transform="translate(120,80)">
+<rect width="960" height="515" rx="16" fill="#fff" />
+<g transform="translate(36,36)">
+<rect width="888" height="443" rx="12" fill="#1f2937" />
+<!-- patrón central: círculos y estrella para tener textura -->
+<g transform="translate(70,50)" fill="#fff" opacity="0.95">
+<circle cx="120" cy="80" r="28" />
+<circle cx="300" cy="100" r="24" />
+<circle cx="500" cy="60" r="34" />
+<circle cx="680" cy="120" r="22" />
+<path d="M420 200 L440 240 L400 240 Z" />
+</g>
+<text x="444" y="380" font-size="48" text-anchor="middle" fill="#ffb3c6" font-family="Arial" font-weight="700">¡Feliz Cumple!</text>
+<text x="444" y="420" font-size="24" text-anchor="middle" fill="#f8fafc">Escanea el QR o abre el link</text>
+</g>
+</g>
+
+
+<!-- Zona para QR: deja espacio para colocar el QR que generarás con la URL -->
+<rect x="980" y="540" width="170" height="120" rx="8" fill="#fff" opacity="0.0" />
+</svg>
